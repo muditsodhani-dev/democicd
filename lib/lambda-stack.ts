@@ -9,7 +9,7 @@ export class lambdaStack extends cdk.Stack {
       const demolambda = new lambda.Function(this, 'LambdaFunction', {
         runtime: lambda.Runtime.NODEJS_22_X,
         handler: 'index.handler',
-        code: lambda.Code.fromInline('exports.handler = _ => "Hello, MuditSodhani from CDK";')
+        code: lambda.Code.fromInline('exports.handler = _ => "Hello, Mudit Sodhani from CDK";')
       });
     }
 }
